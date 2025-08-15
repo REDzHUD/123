@@ -1,0 +1,7 @@
+while true do
+
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = CFrame.new(159.33482360839844, 570.8761596679688, -845.4562377929688)
+
+            wait(2)
+
+            end
